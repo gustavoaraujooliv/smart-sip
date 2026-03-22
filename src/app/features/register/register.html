@@ -1,0 +1,79 @@
+<section class="container">
+  <header class="header-container">
+    <div class="country-container">
+      <img
+        class="logo-country"
+        src="assets/logos/brazil_Logo.png"
+        alt="Brazil logo"
+      />
+      <img
+        class="logo-country"
+        src="assets/logos/german_Logo.png"
+        alt="German logo"
+      />
+      <img
+        class="logo-country"
+        src="assets/logos/USA_Logo.png"
+        alt="USA logo"
+      />
+    </div>
+    <div class="welcome-container">
+      <p class="welcome-text">Bem vindo ao</p>
+      <p class="welcome-text">SmartSip</p>
+    </div>
+  </header>
+
+  <main>
+    <form class="form-container" [formGroup]="form">
+      <p class="form-title">Realize seu cadastro</p>
+      <input
+        class="custom-input"
+        type="text"
+        formControlName="login"
+        placeholder="E-mail"
+      />
+      <input
+        class="custom-input"
+        type="password"
+        formControlName="password"
+        placeholder="Senha"
+      />
+      <input
+        class="custom-input"
+        type="text"
+        formControlName="name"
+        placeholder="Nome"
+      />
+      <input
+        class="custom-input"
+        type="number"
+        formControlName="age"
+        placeholder="Idade"
+      />
+      <input
+        class="custom-input"
+        type="number"
+        formControlName="sodium"
+        placeholder="Limite diário de sódio"
+      />
+      <input
+        class="custom-input"
+        type="number"
+        formControlName="water"
+        placeholder="Limite diário de água"
+      />
+      <select name="sex_select" id="sex_select" formControlName="gender" class="custom-input">
+        @for (option of genderOptions; track $index) {
+          <option [value]="option.value">{{ option.text }}</option>
+        }
+      </select>
+    </form>
+  </main>
+
+  <footer>
+    <div class="btn-container">
+      <button class="submit-btn" matButton="filled">Registrar-se</button>
+      <button class="secondary-btn" matButton="outlined" (click)="goBack()">Voltar</button>
+    </div>
+  </footer>
+</section>

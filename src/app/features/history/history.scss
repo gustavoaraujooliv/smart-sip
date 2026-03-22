@@ -1,0 +1,64 @@
+:host {
+  animation: fadeIn 0.2s ease-in-out;
+  height: 72vh;
+  display: block;
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    color: #fff;
+    gap: 1rem;
+  }
+
+  .header-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    // border-bottom: 1px solid #ffffff;
+
+    .title {
+      font-weight: 500;
+      margin-bottom: 0.2rem;
+    }
+
+    .submit-btn {
+      margin-top: 0.9rem;
+      width: 35%;
+    }
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    background-color: #ffffff;
+    border-radius: 10px;
+    color: #4aa2f5;
+    font-weight: 400;
+    border: 2px solid #bebebe;
+    padding: 0.5rem;
+    gap: 1rem;
+  }
+
+  .card-list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    align-items: center;
+    max-height: 65vh;
+    overflow-y: scroll;
+  }
+  .top-section, .bottom-section {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .details {
+    border-bottom: 1px solid #4aa2f5;
+  }
+}

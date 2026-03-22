@@ -1,0 +1,39 @@
+<section class="modal-container">
+  <h2 mat-dialog-title>Registre suas ingestões</h2>
+  <mat-dialog-content>
+    <form [formGroup]="form" class="form-container">
+      <input
+        class="custom-input"
+        type="datetime-local"
+        formControlName="date"
+        placeholder=""
+      />
+      <input
+        class="custom-input"
+        type="text"
+        formControlName="food"
+        placeholder="Líquido ingerido"
+      />
+      <input
+        class="custom-input"
+        type="number"
+        formControlName="sodium"
+        placeholder="Consumo diário de sódio"
+      />
+      <input
+        class="custom-input"
+        type="number"
+        formControlName="water"
+        placeholder="Consumo diário de água"
+      />
+    </form>
+  </mat-dialog-content>
+  <div class="btn-container">
+    <button type="button" class="submit-btn" matButton="filled" (click)="close(true)">
+      Registrar
+    </button>
+    <button type="button" class="secondary-btn" matButton="outlined" (click)="close(false)">
+      Cancelar
+    </button>
+  </div>
+</section>

@@ -1,0 +1,25 @@
+<section class="container">
+  <header class="header-section">
+    <h2 class="title">Histórico de ingestão</h2>
+    <button type="button" class="submit-btn" matButton="filled" (click)="openModal()">
+      Adicionar <mat-icon iconPositionEnd>add</mat-icon>
+    </button>
+  </header>
+
+  <main style="width: 100%">
+    <div class="card-list-container">
+      @for (history of historyList; track $index) {
+        <div class="card">
+          <div class="top-section">
+            <span><b>Data:</b> {{history.date | date: "dd/MM/yyyy"}}</span>
+            <span><b>Hora:</b> {{history.time}}</span>
+          </div>
+          <div class="bottom-section">
+            <span><b>Sódio</b>: {{history.sodium}}mg</span>
+            <span><b>Água:</b> {{history.water}}mL</span>
+          </div>
+        </div>
+      }
+    </div>
+  </main>
+</section>

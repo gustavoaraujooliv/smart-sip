@@ -1,0 +1,43 @@
+<section class="container">
+  <header class="header-section">
+    <p>Fala com o SIP AI</p>
+    <p>Seu melhor companheiro</p>
+  </header>
+
+  <main style="width: 100%">
+    <div class="chat-container">
+      @for (message of messages(); track $index) {
+        <div
+          class="chat-message"
+          [ngClass]="{
+            left: message.source === 'AI',
+            right: message.source === 'user',
+          }"
+        >
+          {{ message.content }}
+        </div>
+      }
+      @if (loading()) {
+          <div class="chat-message left">
+            <span class="loader"></span>
+          </div>
+        }
+      <form [formGroup]="form" class="form-container">
+        <input
+          type="text"
+          class="custom-input"
+          formControlName="message"
+          placeholder="Insira sua mensagem"
+        />
+        <button
+          type="button"
+          class="submit-btn"
+          matButton="filled"
+          (click)="send()"
+        >
+          Enviar
+        </button>
+      </form>
+    </div>
+  </main>
+</section>
