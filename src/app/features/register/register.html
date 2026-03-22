@@ -52,15 +52,19 @@
       />
       <input
         class="custom-input"
-        type="number"
+        type="text"
         formControlName="sodium"
-        placeholder="Limite diário de sódio"
+        mask="0*"
+        placeholder="Limite diário de sódio (mg)"
+        suffix=" mg"
       />
       <input
         class="custom-input"
-        type="number"
+        type="text"
         formControlName="water"
-        placeholder="Limite diário de água"
+        placeholder="Limite diário de água (mL)"
+        mask="0*"
+        suffix=" mL"
       />
       <select name="sex_select" id="sex_select" formControlName="gender" class="custom-input">
         @for (option of genderOptions; track $index) {

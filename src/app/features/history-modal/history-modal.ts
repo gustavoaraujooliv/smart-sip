@@ -9,6 +9,7 @@ import {
   MAT_DIALOG_DATA,
   MatDialogRef,
 } from '@angular/material/dialog';
+import { NgxMaskDirective, provideNgxMask } from 'ngx-mask';
 
 @Component({
   selector: 'app-history-modal',
@@ -19,7 +20,9 @@ import {
     MatDialogClose,
     MatButtonModule,
     ReactiveFormsModule,
+    NgxMaskDirective
   ],
+  providers: [provideNgxMask()],
   templateUrl: './history-modal.html',
   styleUrl: './history-modal.scss',
 })

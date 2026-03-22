@@ -16,15 +16,19 @@
       />
       <input
         class="custom-input"
-        type="number"
+        type="text"
         formControlName="sodium"
-        placeholder="Consumo diário de sódio"
+        placeholder="Consumo diário de sódio (mg)"
+        mask="0*"
+        suffix=" mg"
       />
       <input
         class="custom-input"
-        type="number"
+        type="text"
         formControlName="water"
-        placeholder="Consumo diário de água"
+        placeholder="Consumo diário de água (mL)"
+        mask="0*"
+        suffix=" mL"
       />
     </form>
   </mat-dialog-content>
