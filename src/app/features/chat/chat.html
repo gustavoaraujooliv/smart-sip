@@ -14,7 +14,7 @@
             right: message.source === 'user',
           }"
         >
-          {{ message.content }}
+          <span>{{ message.content }}</span>
         </div>
       }
       @if (loading()) {
@@ -22,22 +22,25 @@
             <span class="loader"></span>
           </div>
         }
-      <form [formGroup]="form" class="form-container">
-        <input
+    </div>
+    <form [formGroup]="form" class="form-container">
+        <textarea
           type="text"
           class="custom-input"
           formControlName="message"
           placeholder="Insira sua mensagem"
-        />
+          (input)="autoResize($event)"
+          (change)="autoResize($event)"
+        ></textarea>
         <button
           type="button"
           class="submit-btn"
           matButton="filled"
+          [disabled]="loading()"
           (click)="send()"
         >
           Enviar
         </button>
       </form>
-    </div>
   </main>
 </section>
